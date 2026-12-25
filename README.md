@@ -18,7 +18,7 @@ There is no Mac version yet. These files are for PCs with an Intel or AMD proces
 
 **Windows** says that it protected your PC, because Farhand has no paid certificate. Choose
 **More info**, then **Run anyway**. If Windows asks whether Farhand may use the network, choose
-**Allow**. The Windows installer is new and hasn't been tried on a real computer yet.
+**Allow**.
 
 **The AppImage** doesn't get installed. Right-click it, choose **Properties** and allow it to run
 as a program, then double-click it.
