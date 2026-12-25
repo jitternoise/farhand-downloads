@@ -3,16 +3,16 @@
 Control one of your computers from another, across different networks. Everything is encrypted
 from one computer to the other, and you need no account.
 
-## Download version 0.6.1
+## Download version 0.6.3
 
 Install Farhand on both computers. Choose the file for each one:
 
 | System | Download | After opening it |
 | --- | --- | --- |
-| Windows | [Farhand-Setup-0.6.1.exe](https://github.com/jitternoise/farhand-downloads/releases/download/v0.6.1/Farhand-Setup-0.6.1.exe) | Farhand installs itself and opens |
-| Ubuntu, Debian, Mint | [Farhand-0.6.1.deb](https://github.com/jitternoise/farhand-downloads/releases/download/v0.6.1/Farhand-0.6.1.deb) | Choose **Install** and enter your password |
-| Fedora, openSUSE | [Farhand-0.6.1.rpm](https://github.com/jitternoise/farhand-downloads/releases/download/v0.6.1/Farhand-0.6.1.rpm) | Choose **Install** and enter your password |
-| Other Linux | [Farhand-0.6.1.AppImage](https://github.com/jitternoise/farhand-downloads/releases/download/v0.6.1/Farhand-0.6.1.AppImage) | See below |
+| Windows | [Farhand-Setup-0.6.3.exe](https://github.com/jitternoise/farhand-downloads/releases/download/v0.6.3/Farhand-Setup-0.6.3.exe) | Farhand installs itself and opens |
+| Ubuntu, Debian, Mint | [Farhand-0.6.3.deb](https://github.com/jitternoise/farhand-downloads/releases/download/v0.6.3/Farhand-0.6.3.deb) | Choose **Install** and enter your password |
+| Fedora, openSUSE | [Farhand-0.6.3.rpm](https://github.com/jitternoise/farhand-downloads/releases/download/v0.6.3/Farhand-0.6.3.rpm) | Choose **Install** and enter your password |
+| Other Linux | [Farhand-0.6.3.AppImage](https://github.com/jitternoise/farhand-downloads/releases/download/v0.6.3/Farhand-0.6.3.AppImage) | See below |
 
 There is no Mac version yet. These files are for PCs with an Intel or AMD processor.
 
